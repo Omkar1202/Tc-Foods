@@ -1,0 +1,16 @@
+div {
+  display: flex;
+  align-items: center;
+}
+
+div a {
+  background-color: rgb(160, 158, 158);
+  border-radius: 25%;
+  padding: 0.6rem;
+  color: white;
+  margin-right: 1rem;
+}
+
+div a:hover {
+  background-color: rgb(51, 50, 50);
+}

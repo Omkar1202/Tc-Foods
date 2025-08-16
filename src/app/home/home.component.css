@@ -1,0 +1,84 @@
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+
+ul li a {
+  height: 25rem;
+  width: 20rem;
+  border: 1px solid grey;
+  border-radius: 1rem;
+  margin: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: grey;
+}
+
+li a:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+ul li a img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  padding: 0.5rem 2rem;
+  position: relative;
+}
+
+.favourite {
+  color: red;
+  position: absolute;
+  top: 0.5rem;
+  right: 1rem;
+  font-size: 1.5rem;
+}
+
+.favourite.not {
+  color: black;
+}
+
+.rating {
+  margin-bottom: 0.5rem;
+}
+
+.product-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+
+.origins {
+  flex: 9;
+}
+
+.origins span {
+  border-radius: 2rem;
+  background-color: rgb(236, 234, 234);
+  color: grey;
+  padding: 0.4rem;
+  font-size: 0.9rem;
+  margin-right: 0.3rem;
+}
+
+.cook-time {
+  font-size: 1rem;
+  flex: 3;
+  text-align: right;
+}
+
+.price {
+  color: grey;
+  margin-top: 0.2rem;
+  font-weight: 600;
+}
